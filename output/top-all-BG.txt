@@ -1,1 +1,1 @@
-vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&sni=gateway.icloud.com&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&sid=77bb0d07bddbc832#BG_01_425ms_5.35MB%2Fs
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&sni=gateway.icloud.com&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&sid=77bb0d07bddbc832#BG_01_474ms_4.71MB%2Fs

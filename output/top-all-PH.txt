@@ -1,2 +1,0 @@
-trojan://5t6i121em5lkmsmk@ph001.zestapp778.com:46298?security=tls&sni=ph001.zestapp778.com&insecure=0&allowInsecure=0&type=tcp&headerType=none#PH_01_864ms_2.48MB%2Fs
-trojan://5t6i121em5lkmsmk@130.94.52.157:46298?security=tls&sni=ph001.zestapp778.com&insecure=0&allowInsecure=0&type=tcp&headerType=none&fp=firefox#PH_02_874ms_2.45MB%2Fs

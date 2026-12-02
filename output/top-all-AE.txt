@@ -1,1 +1,0 @@
-vless://0d607d84-0ae0-4b9c-a4f3-1766ab456e02@uae.purchasebot.net:443?security=reality&encryption=none&sni=bunny.net&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=_0hmzeEAGEx6boacV3d-FrFGaFBYfdvJno39FxveJwM&sid=e7c5f2a9#AE_01_556ms_1.13MB%2Fs

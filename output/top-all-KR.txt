@@ -1,5 +1,0 @@
-trojan://5t6i121em5lkmsmk@158.247.255.150:48851?security=tls&sni=kr002.zestapp778.com&insecure=0&allowInsecure=0&type=tcp&headerType=none&fp=firefox#KR_01_553ms_3.49MB%2Fs
-trojan://5t6i121em5lkmsmk@kr002.zestapp778.com:48851?security=tls&sni=kr002.zestapp778.com&insecure=0&allowInsecure=0&type=tcp&headerType=none#KR_02_587ms_3.47MB%2Fs
-vless://a2de9567-9646-45a9-a410-7303a43bdb6c@151.245.106.49:2053?security=reality&encryption=none&sni=www.cloudflare.com&insecure=0&type=tcp&headerType=none&fp=random&pbk=F6C33iIbfmt1mUsuLTarIC8ygdHKMqsaGvrSQltyxUo&sid=429499c03d4cc8a0#KR_03_742ms_3.15MB%2Fs
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.39.4.109:13672?security=reality&encryption=none&sni=www.apple.com&insecure=0&type=tcp&headerType=none&fp=random&flow=xtls-rprx-vision&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&sid=48050fab#KR_04_709ms_0.50MB%2Fs
-vless://814bd064-544d-4255-a070-5705c03f6da9@3.39.4.109:18967?security=reality&encryption=none&sni=www.apple.com&insecure=0&type=tcp&headerType=none&fp=edge&flow=xtls-rprx-vision&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&sid=48050fab#KR_05_722ms_0.48MB%2Fs
