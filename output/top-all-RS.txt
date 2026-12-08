@@ -1,1 +1,1 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&encryption=none&sni=static-7wpa.sagereef.org&insecure=0&allowInsecure=0&type=grpc&serviceName=mobile.api.Event&fp=firefox#RS_01_279ms_0.39MB%2Fs
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&encryption=none&sni=static-7wpa.sagereef.org&insecure=0&allowInsecure=0&type=grpc&serviceName=mobile.api.Event&fp=firefox#RS_01_306ms_7.51MB%2Fs
