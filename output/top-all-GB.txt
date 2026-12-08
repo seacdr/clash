@@ -1,0 +1,2 @@
+vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?security=tls&encryption=none&sni=lond-1.turbo-tunnel.com&insecure=0&allowInsecure=0&type=grpc&serviceName=assets0949de8b9829&mode=gun&fp=chrome&authority=lond-1.turbo-tunnel.com#GB_01_339ms_4.85MB%2Fs
+vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&encryption=none&sni=lond-1.turbo-tunnel.com&insecure=0&allowInsecure=0&type=grpc&serviceName=assets0949de8b9829&fp=firefox#GB_02_322ms_3.22MB%2Fs
