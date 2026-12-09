@@ -1,1 +1,1 @@
-vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?security=tls&encryption=none&sni=qospnctxoflmacqsro.fcloudservices.site&insecure=0&allowInsecure=0&type=tcp&headerType=none&alpn=h2,http/1.1#FI_01_845ms_0.63MB%2Fs
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&sni=www.cloudflare.com&type=tcp&headerType=none&flow=xtls-rprx-vision&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#FI_01_853ms_1.11MB%2Fs

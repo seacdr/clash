@@ -1,2 +1,1 @@
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&sni=tajomk.co.uk&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&sid=8f1672adae6b9a11#TR_01_864ms_1.30MB%2Fs
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@64.49.15.180:2083?security=reality&encryption=none&sni=tajomk.co.uk&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&sid=8f1672adae6b9a11#TR_02_843ms_0.31MB%2Fs
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@sin1.nihaoschool.space:443?sni=sin1.nihaoschool.space&insecure=0&fp=chrome&alpn=h3#TR_01_283ms_7.36MB%2Fs
