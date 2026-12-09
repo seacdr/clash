@@ -1,2 +1,1 @@
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@78.17.208.185:8444?security=reality&encryption=none&sni=78-17-208-185.sslip.io&type=grpc&serviceName=grpc&mode=gun&fp=firefox&pbk=ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o&sid=3db7a121449d89da#FR_01_253ms_8.09MB%2Fs
-anytls://dongtaiwang.com@ip5.934618.xyz:23550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_02_275ms_5.97MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:23550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_290ms_1.04MB%2Fs

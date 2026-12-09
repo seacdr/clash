@@ -1,1 +1,1 @@
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.164:443?security=reality&encryption=none&sni=ea3933t.fi1.h1clayd.click&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75#EE_01_1439ms_0.31MB%2Fs
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.164:443?security=reality&encryption=none&sni=ea3933t.fi1.h1clayd.click&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75#EE_01_1748ms_0.29MB%2Fs
