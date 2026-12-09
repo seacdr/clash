@@ -1,1 +1,1 @@
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.14.201.96:443?security=reality&encryption=none&sni=c3b9d8t.fi7.nodegate.club&insecure=0&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE&sid=470f6bb244a06faa#FI_01_924ms_0.99MB%2Fs
+vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?security=tls&encryption=none&sni=qospnctxoflmacqsro.fcloudservices.site&insecure=0&allowInsecure=0&type=tcp&headerType=none&alpn=h2,http/1.1#FI_01_845ms_0.63MB%2Fs

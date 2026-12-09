@@ -1,1 +1,2 @@
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?security=reality&encryption=none&sni=95e489t.pl17.hopnode.icu&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8#PL_01_1300ms_0.37MB%2Fs
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.131.7:443?security=reality&encryption=none&sni=by1.nfnpx.online&type=tcp&headerType=none&flow=xtls-rprx-vision&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&sid=9169314a19131b2f#PL_01_939ms_0.95MB%2Fs
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?security=reality&encryption=none&sni=95e489t.pl17.hopnode.icu&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8#PL_02_1490ms_0.15MB%2Fs
