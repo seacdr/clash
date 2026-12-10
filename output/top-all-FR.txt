@@ -1,1 +1,1 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:23550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_290ms_1.04MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_238ms_3.91MB%2Fs
