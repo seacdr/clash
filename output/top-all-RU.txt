@@ -1,1 +1,1 @@
-vless://286f916f-684b-4308-8550-7f53634b6e53@178.170.197.156:443?security=tls&encryption=none&sni=spetsmashlo.online&insecure=0&allowInsecure=0&type=ws&path=/media/stream/App9iDhytmdg&fp=firefox#RU_01_1075ms_0.25MB%2Fs
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?security=reality&encryption=none&sni=90ac46t.msk1.safetunn.shop&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63#RU_01_802ms_1.09MB%2Fs
