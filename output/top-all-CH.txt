@@ -1,1 +1,1 @@
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&encryption=none&sni=db66aft.ch1.h1clayd.click&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac#CH_01_893ms_0.70MB%2Fs
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?security=reality&encryption=none&sni=db66aft.ch1.h1clayd.click&insecure=0&type=tcp&headerType=none&fp=chrome&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac#CH_01_1292ms_0.20MB%2Fs

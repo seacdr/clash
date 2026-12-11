@@ -1,1 +1,2 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_238ms_3.91MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_265ms_1.08MB%2Fs
+vless://0062b80c-1a66-4603-8135-1b6618c111b3@82.148.241.50:443?security=tls&encryption=none&sni=w1-fr1.mixerobxod.site&insecure=0&allowInsecure=0&type=ws&host=w1-fr1.mixerobxod.site&path=/e836aaccf195&fp=firefox&alpn=http/1.1#FR_02_1436ms_0.13MB%2Fs

@@ -1,1 +1,1 @@
-vless://7ee5caea-99d1-4789-b554-bd60eca242a3@cdn7.salamfox.ir:443?security=tls&encryption=none&sni=cdn7.salamfox.ir&insecure=0&allowInsecure=0&type=ws&host=cdn7.salamfox.ir&path=/7ee5caea-99d1-4789-b554-bd60eca242a3&fp=chrome#GB_01_1209ms_0.99MB%2Fs
+hysteria2://gb:KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@2.26.92.58:19305?sni=linen58.copperkiln.top&insecure=0&alpn=h3#GB_01_2111ms_1.86MB%2Fs
