@@ -1,1 +1,1 @@
-hysteria2://gb:KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@2.26.92.58:19305?sni=linen58.copperkiln.top&insecure=0&alpn=h3#GB_01_2111ms_1.86MB%2Fs
+vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?security=reality&encryption=none&sni=e9cc2et.se-p1.hopnode.icu&insecure=0&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24#GB_01_2315ms_0.25MB%2Fs
