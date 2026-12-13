@@ -1,1 +1,2 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_277ms_8.06MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_264ms_1.80MB%2Fs
+vless://9a97725d-12f6-4b67-9153-37d7130799f7@177.1.187.228:8443?security=reality&encryption=none&sni=partners.gosuslugi.ru&type=tcp&headerType=none&host=partners.gosuslugi.ru&path=/&fp=firefox&flow=xtls-rprx-vision&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs&packet-encoding=xudp#FR_02_1810ms_0.13MB%2Fs

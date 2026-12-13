@@ -1,2 +1,1 @@
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&encryption=none&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7#SE_01_1096ms_0.35MB%2Fs
-vless://2c7ac017-69f9-483d-b59a-362917009b5c@179.254.130.19:2083?security=tls&encryption=none&sni=onecloudstream.com&insecure=0&allowInsecure=0&type=ws&path=/vless-ws&fp=firefox&alpn=http/1.1#SE_02_1292ms_0.20MB%2Fs
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@109.66.98.61:443?security=reality&encryption=none&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7#SE_01_1869ms_0.13MB%2Fs
