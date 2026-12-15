@@ -1,2 +1,1 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_258ms_5.70MB%2Fs
-vless://c6156d91-378b-4408-b5b3-2dae7befd6bd@185.252.148.172.nip.io:2053?security=reality&encryption=none&sni=www.microsoft.com&type=tcp&headerType=none&fp=chrome&pbk=M-b_Ogn4yYu72L-pyHTG6FsPECzUfpBhIsSUYcLU8A4&sid=8c269e00&spx=/74d742e1e8f02fc&support-x25519mlkem768=true#FR_02_1705ms_1.13MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:36650?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_286ms_1.95MB%2Fs
