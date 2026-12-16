@@ -1,1 +1,1 @@
-vless://38fb8354-b664-4c72-b33b-38ff00021b6c@109.66.98.59:443?security=reality&encryption=none&sni=e9cc2et.se-p1.hopnode.icu&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174#SE_01_1000ms_0.30MB%2Fs
+vless://38fb8354-b664-4c72-b33b-38ff00021b6c@109.66.98.59:443?security=reality&encryption=none&sni=e9cc2et.se-p1.hopnode.icu&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174#SE_01_783ms_1.09MB%2Fs
