@@ -1,1 +1,1 @@
-vless://55bd4521-3f45-4749-9855-6f37d0140984@ec5a2bg.es2.hopnode.icu:443?security=reality&encryption=none&sni=ec5a2bg.es2.hopnode.icu&insecure=0&type=grpc&serviceName=fbff9296e4c2&fp=chrome&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475#EE_01_2074ms_0.39MB%2Fs
+vless://55bd4521-3f45-4749-9855-6f37d0140984@ec5a2bg.es2.hopnode.icu:443?security=reality&encryption=none&sni=ec5a2bg.es2.hopnode.icu&insecure=0&type=grpc&serviceName=fbff9296e4c2&fp=chrome&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475#EE_01_1102ms_0.38MB%2Fs
