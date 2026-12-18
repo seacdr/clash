@@ -1,1 +1,1 @@
-vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@08027.sdwan.digitaldashcloud.com:5457?security=reality&encryption=none&sni=api.adidas.com&type=tcp&headerType=none&flow=xtls-rprx-vision&pbk=8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw&sid=9da3779ceafd#GB_01_843ms_1.38MB%2Fs
+vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@08027.sdwan.digitaldashcloud.com:5457?security=reality&encryption=none&sni=api.adidas.com&type=tcp&headerType=none&flow=xtls-rprx-vision&pbk=8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw&sid=9da3779ceafd#GB_01_892ms_1.07MB%2Fs
