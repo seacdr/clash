@@ -1,1 +1,1 @@
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?security=reality&encryption=none&sni=95e489t.pl17.hopnode.icu&type=tcp&headerType=none&host=95e489t.pl17.hopnode.icu&fp=chrome&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&sid=1463e3da6fb051f8#PL_01_1742ms_0.11MB%2Fs
+vless://145099d6-7570-2139-bdc9-d9c384715a53@188.130.231.151:443?security=tls&encryption=none&sni=entry15.hagrid-connected.com&insecure=0&allowInsecure=0&type=tcp&headerType=none&fp=firefox&alpn=h2,http/1.1&flow=xtls-rprx-vision#PL_01_1543ms_0.10MB%2Fs
