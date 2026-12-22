@@ -1,1 +1,1 @@
-vless://55bd4521-3f45-4749-9855-6f37d0140984@ec5a2bg.es2.hopnode.icu:443?security=reality&encryption=none&sni=ec5a2bg.es2.hopnode.icu&insecure=0&type=grpc&serviceName=fbff9296e4c2&fp=chrome&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475#EE_01_486ms_1.55MB%2Fs
+vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?security=reality&encryption=none&sni=4d4f0et.ee5.tidalnest.shop&type=tcp&headerType=none&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a#EE_01_905ms_1.12MB%2Fs
