@@ -1,1 +1,1 @@
-hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?sni=dl.shayanshopsoftnew.ir&insecure=0&alpn=h3&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#FI_01_478ms_1.33MB%2Fs
+hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?sni=dl.shayanshopsoftnew.ir&insecure=0&alpn=h3&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#FI_01_313ms_1.75MB%2Fs
