@@ -1,1 +1,1 @@
-vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&sni=www.speedtest.net&type=tcp&headerType=none&fp=chrome&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&sid=52c46bf7fdd3b5be&packetencoding=xudp#LV_01_1381ms_0.16MB%2Fs
+vless://15bf3b6c-7464-44f5-8720-02266e769186@144.31.174.186:2053?security=reality&encryption=none&sni=www.samsung.com&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=qlEfCPyaZAb_DqUZbd9Rv1jjxeaVKxqWGJkXJ_Gw2WA&sid=82c22bbb2ceda071#LV_01_887ms_0.20MB%2Fs
