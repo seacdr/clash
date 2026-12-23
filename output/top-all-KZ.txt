@@ -1,1 +1,1 @@
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@155.212.145.107:28565?security=reality&encryption=none&sni=kz.chick-team.ru&insecure=0&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM&sid=f9f1d5f7fa9ce307#KZ_01_1179ms_0.76MB%2Fs
+vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?security=reality&encryption=none&sni=kz2.s812331.shop&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572#KZ_01_1019ms_0.15MB%2Fs
