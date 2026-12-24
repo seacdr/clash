@@ -1,1 +1,1 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&encryption=none&sni=static-7wpa.sagereef.org&insecure=0&allowInsecure=0&type=grpc&serviceName=mobile.api.Event&fp=firefox#RS_01_306ms_7.51MB%2Fs
+vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?security=reality&encryption=none&sni=rs01.importmsk.org&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI#RS_01_884ms_0.72MB%2Fs
