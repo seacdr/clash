@@ -1,1 +1,2 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:45550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_262ms_3.10MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:45550?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_268ms_7.74MB%2Fs
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@45.95.98.129:443?security=reality&encryption=none&sni=fr.aether-runet.top&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=mbd06LKGZlQInmxNq_AOgRT_EuOMQyjX5ArfxoWpFWY&sid=d14c88e86e91bf45#FR_02_765ms_1.37MB%2Fs

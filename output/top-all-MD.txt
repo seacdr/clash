@@ -1,0 +1,1 @@
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:443?security=reality&encryption=none&sni=md.shtora-vpn.com&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=2gkg3dTcOiOFpVKt5a6oAvC5cz4CCXlCT8IE-ypIQFI&sid=ddb048ccc547a794#MD_01_828ms_1.08MB%2Fs
