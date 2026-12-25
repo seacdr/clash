@@ -1,1 +1,1 @@
-vless://61e35d06-e0a2-4088-bc62-cd0433cc3ff1@130.78.31.143:443?security=reality&encryption=none&sni=pl2.wlvpn.store&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU#PL_01_1778ms_0.27MB%2Fs
+vless://61e35d06-e0a2-4088-bc62-cd0433cc3ff1@130.78.31.143:443?security=reality&encryption=none&sni=pl2.wlvpn.store&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU#PL_01_841ms_0.81MB%2Fs
