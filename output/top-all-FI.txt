@@ -1,1 +1,1 @@
-vless://6ef0be70-f97a-449e-8172-3e7b81b65747@82.41.162.246:443?security=reality&encryption=none&sni=de09b2g.fi-p2.safetunn.shop&type=grpc&serviceName=f2f5fad2c5c2&fp=firefox&pbk=McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk&sid=0962c67e1369530c#FI_01_358ms_1.80MB%2Fs
+vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@2.26.52.146:2053?security=reality&encryption=none&sni=www.asus.com&allowInsecure=0&type=grpc&serviceName=grpc&mode=gun&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8#FI_01_314ms_6.85MB%2Fs
