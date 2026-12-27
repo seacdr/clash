@@ -1,1 +1,1 @@
-vless://cb37b50d-6568-0003-a138-793bc34e02ca@93.152.217.175:443?security=tls&encryption=none&sni=insightfailover.ratethatrestaurant.org&insecure=0&allowInsecure=0&type=ws&path=/media/ws/#IN_01_1292ms_0.71MB%2Fs
+vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&encryption=none&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=/&fp=chrome&flow=xtls-rprx-vision&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro&sid=79ce32eef8138ae8&packet-encoding=xudp#IN_01_1291ms_0.32MB%2Fs

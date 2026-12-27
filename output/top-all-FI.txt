@@ -1,1 +1,1 @@
-vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@2.26.52.146:2053?security=reality&encryption=none&sni=www.asus.com&allowInsecure=0&type=grpc&serviceName=grpc&mode=gun&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8#FI_01_314ms_6.85MB%2Fs
+vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@2.26.52.146:2053?security=reality&encryption=none&sni=www.asus.com&type=grpc&serviceName=grpc&mode=gun&fp=firefox&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8#FI_01_337ms_2.61MB%2Fs

@@ -1,1 +1,1 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?security=reality&encryption=none&sni=6eceedt.tr2.safetunn.shop&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa#TR_01_1040ms_0.28MB%2Fs
+vless://1bfd5099-9a9b-4bdf-8246-768c539c7cc1@201.50.115.101:443?security=reality&encryption=none&sni=turk.gramstar.online&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34&sid=356e1f17650145d8#TR_01_1085ms_0.55MB%2Fs
