@@ -1,1 +1,1 @@
-vless://1bfd5099-9a9b-4bdf-8246-768c539c7cc1@201.50.115.101:443?security=reality&encryption=none&sni=turk.gramstar.online&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34&sid=356e1f17650145d8#TR_01_1085ms_0.55MB%2Fs
+vless://1bfd5099-9a9b-4bdf-8246-768c539c7cc1@201.50.115.101:443?security=reality&encryption=none&sni=turk.gramstar.online&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=j9DHD5-d7LZNY3QE-FY9vDHmvPHVwJnrhPDJGxgfI34&sid=356e1f17650145d8#TR_01_909ms_1.18MB%2Fs
