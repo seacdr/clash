@@ -1,1 +1,1 @@
-vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&sni=kz.pink-service.ru&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad#KZ_01_1000ms_0.38MB%2Fs
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&sni=kz.pink-service.ru&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&sid=86b80f1e713a33ad#KZ_01_1065ms_1.02MB%2Fs

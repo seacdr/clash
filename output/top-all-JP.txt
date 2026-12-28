@@ -1,1 +1,1 @@
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?security=tls&encryption=none&sni=jp3.yohototo.top&insecure=0&allowInsecure=0&type=ws&host=jp3.yohototo.top&path=/tyxyws&fp=qq#JP_01_2212ms_1.33MB%2Fs
+vless://add05ce6-327b-49b5-82bd-afb237489d8d@103.115.18.42:443?security=reality&encryption=none&sni=japan-host.wsprojects.xyz&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=pwZCReJQ5EADCBdEFk3zY6kvaV-N22RD43nAjkPLwE0&sid=cadefc2e1356a86f#JP_01_620ms_0.41MB%2Fs
