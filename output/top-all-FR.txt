@@ -1,1 +1,2 @@
-anytls://dongtaiwang.com@ip5.934618.xyz:55001?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_255ms_8.41MB%2Fs
+anytls://dongtaiwang.com@ip5.934618.xyz:55001?security=tls&sni=ip5.934618.xyz&insecure=0&allowInsecure=0&type=tcp&headerType=none#FR_01_269ms_7.60MB%2Fs
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0289@prem-n1.go-cdn.dev:34038?security=tls&encryption=none&sni=prem.pythoncdn.com&insecure=0&allowInsecure=0&type=tcp&headerType=none&flow=xtls-rprx-vision#FR_02_1042ms_1.50MB%2Fs

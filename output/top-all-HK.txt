@@ -1,1 +1,1 @@
-hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com:443?insecure=0#HK_01_58ms_23.27MB%2Fs
+vless://9015df98-bede-40a9-a3ea-bd7b9973b48d@tool.toolfable.com:443?security=tls&encryption=none&sni=tool.toolfable.com&insecure=0&allowInsecure=0&type=ws&headerType=none&host=tool.toolfable.com&path=/70079ed6b1a3&fp=chrome&alpn=http/1.1#HK_01_1826ms_1.05MB%2Fs
