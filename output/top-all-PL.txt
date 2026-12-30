@@ -1,1 +1,2 @@
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.90.48:7298?security=reality&encryption=none&sni=velitkm.com&insecure=0&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&sid=8c01e365#PL_01_1373ms_0.93MB%2Fs
+vless://37d5517c-c793-4d5b-a0d4-52b7f0fc3d56@pnldir.connectads.ir:2089?security=reality&encryption=none&sni=www.apple.com&type=tcp&headerType=none&fp=chrome&pbk=W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ&sid=f6a7b8c9#PL_01_791ms_0.47MB%2Fs
+vless://a4256f93-bffe-43e0-81ee-58139264e67f@91.92.49.181:443?security=reality&encryption=none&sni=pola.amanservice.online&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0#PL_02_749ms_0.38MB%2Fs

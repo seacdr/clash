@@ -1,0 +1,1 @@
+vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?security=reality&encryption=none&sni=bl2-mwscloud.msemse.ru&insecure=0&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&sid=165392389d994467#BG_01_845ms_0.13MB%2Fs

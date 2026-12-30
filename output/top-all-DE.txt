@@ -1,1 +1,1 @@
-vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@de2.lalibobi.online:443?security=reality&encryption=none&sni=rheinmode.rtxownerez.com&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&sid=569eb4ca6edbd45f#DE_01_861ms_1.04MB%2Fs
+vless://5b422ca3-79c1-489e-bf54-f9cfa937749d@de3.seliora.ru:8443?security=reality&encryption=none&sni=de3.seliora.ru&type=tcp&headerType=none&fp=firefox&flow=xtls-rprx-vision&pbk=M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs&sid=692d332656c3a86f#DE_01_750ms_0.62MB%2Fs
