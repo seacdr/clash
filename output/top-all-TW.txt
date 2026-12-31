@@ -1,1 +1,1 @@
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&insecure=0&allowInsecure=0&type=ws&host=zephyr-tw2.bpca2026.top&path=/images#TW_01_1264ms_0.14MB%2Fs
+vless://7dc278be-437f-4688-8a7b-09a487f13a54@b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top:443?security=reality&encryption=none&sni=www.blender.org&type=tcp&headerType=none&fp=edge&flow=xtls-rprx-vision&pbk=rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk&sid=afefc2e3#TW_01_264ms_4.29MB%2Fs
