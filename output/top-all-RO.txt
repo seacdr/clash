@@ -1,1 +1,1 @@
-vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?security=tls&encryption=none&sni=de10-ru.node.aleque-cdn.net&insecure=0&allowInsecure=0&type=ws&host=de10-ru.node.aleque-cdn.net&path=/entry/aleque/de10&fp=firefox&alpn=h2,http/1.1#RO_01_1374ms_1.12MB%2Fs
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&sni=mobile.telekom.ro&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&sid=b25fad35f7a026d8#RO_01_885ms_0.55MB%2Fs

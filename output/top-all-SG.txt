@@ -1,1 +1,2 @@
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?security=tls&encryption=none&sni=specialforces.asia&insecure=0&allowInsecure=0&type=ws&host=specialforces.asia&fp=chrome#SG_01_1386ms_0.21MB%2Fs
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?security=tls&encryption=none&sni=specialforces.asia&insecure=0&allowInsecure=0&type=ws&host=specialforces.asia&path=/&fp=chrome#SG_01_1882ms_1.15MB%2Fs
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.21:2096?security=tls&encryption=none&sni=specialforces.asia&insecure=0&allowInsecure=0&type=ws&host=specialforces.asia&path=/&packetencoding=xudp#SG_02_1294ms_0.89MB%2Fs
