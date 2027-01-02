@@ -1,1 +1,1 @@
-vless://f47b9c3c-7b4a-42da-8696-33d426b68562@83.228.244.116:443?security=reality&encryption=none&sni=www.cloudflare.com&type=tcp&fp=chrome&flow=xtls-rprx-vision&pbk=GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw&sid=e94651569c57#CH_01_700ms_1.25MB%2Fs
+vless://f47b9c3c-7b4a-42da-8696-33d426b68562@83.228.244.116:443?security=reality&encryption=none&sni=www.cloudflare.com&type=tcp&headerType=none&fp=chrome&flow=xtls-rprx-vision&pbk=GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw&sid=e94651569c57#CH_01_702ms_0.30MB%2Fs
